@@ -9,6 +9,70 @@
     --transition-speed: 0.3s;
 }
 
+/* Light Mode Variables */
+.light-mode {
+    --primary-color: #d32f2f; /* Bold Red/Orange for contrast */
+    --secondary-color: #111111;
+    --bg-color: #f4f4f4;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+}
+
+/* Light Mode specific adjustments */
+.light-mode .navbar {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-bottom: 1px solid #ddd;
+}
+
+.light-mode .hamburger .bar {
+    background-color: var(--secondary-color);
+}
+
+.light-mode .bg-dark {
+    background-color: #e0e0e0;
+}
+
+.light-mode .form-group input,
+.light-mode .form-group textarea {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    color: #333;
+}
+
+.light-mode footer {
+    background-color: #ddd;
+    border-top: 1px solid #ccc;
+}
+
+.light-mode .program-card {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.light-mode .contact-wrapper {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.theme-toggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-right: 20px;
+    margin-left: auto;
+    color: var(--secondary-color);
+    transition: transform 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: rotate(30deg);
+}
+
+@media (min-width: 769px) {
+    .theme-toggle {
+        margin-left: 20px;
+    }
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -370,7 +434,7 @@ footer p {
         top: 70px;
         gap: 0;
         flex-direction: column;
-        background-color: #0a0a0a;
+        background-color: var(--bg-color);
         width: 100%;
         text-align: center;
         transition: 0.3s;
