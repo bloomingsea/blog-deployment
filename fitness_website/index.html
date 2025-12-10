@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITSTRONG - Unleash Your Potential</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">FITSTRONG</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="animate-on-scroll">DOMINATE YOUR GOALS</h1>
+            <p class="sub-headline animate-on-scroll">Strength does not come from physical capacity. It comes from an indomitable will.</p>
+            <a href="#contact" class="btn btn-primary animate-on-scroll">START TRAINING</a>
+        </div>
+    </section>
+
+    <!-- Programs / Services Section -->
+    <section id="programs" class="section">
+        <h2 class="section-title animate-on-scroll">OUR PROGRAMS</h2>
+        <div class="programs-container">
+            <div class="program-card animate-on-scroll">
+                <h3>Workout Plans</h3>
+                <p>Customized training schedules designed to push your limits and build muscle.</p>
+            </div>
+            <div class="program-card animate-on-scroll">
+                <h3>Personal Coaching</h3>
+                <p>1-on-1 sessions with elite trainers to perfect your form and maximize results.</p>
+            </div>
+            <div class="program-card animate-on-scroll">
+                <h3>Nutrition Guidance</h3>
+                <p>Fuel your body right with tailored meal plans and nutritional advice.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="section bg-dark">
+        <h2 class="section-title animate-on-scroll">MEET THE TEAM</h2>
+        <div class="trainers-grid">
+            <!-- Trainer 1 -->
+            <div class="trainer-card animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Trainer Mark">
+                <div class="trainer-info">
+                    <h3>Mark "The Titan"</h3>
+                    <p class="specialty">Strength & Conditioning</p>
+                    <p class="bio">Mark specializes in heavy lifting and powerbuilding. He'll help you break your PRs.</p>
+                </div>
+            </div>
+            <!-- Trainer 2 -->
+            <div class="trainer-card animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Trainer Sarah">
+                <div class="trainer-info">
+                    <h3>Sarah Jenkins</h3>
+                    <p class="specialty">HIIT & Cardio</p>
+                    <p class="bio">Sarah brings the energy. Get ready to sweat and shred fat with her high-intensity routines.</p>
+                </div>
+            </div>
+            <!-- Trainer 3 -->
+            <div class="trainer-card animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Trainer David">
+                <div class="trainer-info">
+                    <h3>David Chen</h3>
+                    <p class="specialty">Functional Training</p>
+                    <p class="bio">Focusing on mobility and functional strength to make you fit for life, not just the gym.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Motivational Quotes Section -->
+    <section id="quotes" class="section quotes-section">
+        <div class="quote-container animate-on-scroll">
+            <blockquote>"The only bad workout is the one that didn't happen."</blockquote>
+        </div>
+        <div class="quote-container animate-on-scroll">
+            <blockquote>"Your body can stand almost anything. It’s your mind that you have to convince."</blockquote>
+        </div>
+        <div class="quote-container animate-on-scroll">
+            <blockquote>"Fitness is not about being better than someone else. It’s about being better than you were yesterday."</blockquote>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title animate-on-scroll">JOIN THE MOVEMENT</h2>
+        <div class="contact-wrapper animate-on-scroll">
+            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message sent! We will contact you shortly.');">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Tell us your goals..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">FITSTRONG</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">YouTube</a>
+            </div>
+            <p>&copy; 2023 FITSTRONG. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
